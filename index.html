@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avant-Garde Clothing Co. | Tienda de Ropa</title>
+    <!-- Google Fonts (Tipografía externa para todo el proyecto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome (Iconos de Redes Sociales y Carrito) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Vinculación del archivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ESTRUCTURA OBLIGATORIA: HEADER -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Ejercicio 2: Logo del proyecto (Imagen .png con atributo alt) -->
+            <img src="images/logo.png" alt="Logo oficial de Avant-Garde Clothing" class="logo">
+            
+            <!-- Ejercicio 1: Barra de navegación con lista desordenada -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ESTRUCTURA OBLIGATORIA: MAIN -->
+    <main>
+        
+        <!-- SECCIÓN MULTIMEDIA (Ejercicio 2: Video con controles y subtítulos) -->
+        <section id="inicio" class="hero-section">
+            <h2>Nuestra Nueva Colección</h2>
+            <div class="multimedia-container">
+                <video controls class="main-video">
+                    <source src="videos/video.mp4" type="video/mp4">
+                    <!-- Track obligatorio para subtítulos -->
+                    <track src="subtitulos.vtt" kind="subtitles" srclang="es" label="Español" default>
+                    Tu navegador no soporta videos integrados.
+                </video>
+            </div>
+        </section>
+
+        <!-- SECCIÓN TARJETAS DE PRODUCTO - DISTRIBUIDAS CON FLEXBOX -->
+        <section id="productos" class="productos">
+            <h2>Prendas Destacadas</h2>
+            <div class="products-grid-flex">
+                <!-- Tarjeta de Producto 1 (Uso de article, imagen, descripción, precio y botón con icono) -->
+                <article class="product-card">
+                    <img src="images/Remera Oversize Blanca.png" alt="Remera Oversize Blanca">
+                    <h3>Remera Oversize Blanca</h3>
+                    <p class="description">Algodón 100% premium, ideal para un estilo urbano y cómodo.</p>
+                    <p class="price">$15.000</p>
+                    <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Agregar al carrito</button>
+                </article>
+
+                <!-- Tarjeta de Producto 2 -->
+                <article class="product-card">
+                    <img src="images/Jeans.png" alt="Jean Blue Denim Clásico">
+                    <h3>Jean Blue Denim</h3>
+                    <p class="description">Corte recto tradicional con desgastados ligeros localizados.</p>
+                    <p class="price">$28.500</p>
+                    <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Agregar al carrito</button>
+                </article>
+
+                <!-- Tarjeta de Producto 3 -->
+                <article class="product-card">
+                    <img src="images/campera de cuero.jpg" alt="Campera de Cuero Negra">
+                    <h3>Campera Biker Cuero</h3>
+                    <p class="description">Campera de cuero sintético con cierres reforzados de metal.</p>
+                    <p class="price">$45.000</p>
+                    <button class="btn-cart"><i class="fas fa-shopping-cart"></i> Agregar al carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN RESEÑAS - ORGANIZADAS CON CSS GRID -->
+        <section class="reseñas">
+            <h2>Opiniones de la Comunidad</h2>
+            <div class="reviews-container">
+                <!-- Tarjetas con clase .card para aplicar efectos hover -->
+                <section class="card">
+                    <h4>Camila R.</h4>
+                    <p>"La remera oversize es de una calidad tremenda. Súper gruesa y el calce es tal cual la foto."</p>
+                </section>
+                <section class="card">
+                    <h4>Mateo Silva</h4>
+                    <p>"Excelente atención en el proceso de compra. El envío me llegó a Córdoba en menos de 48 horas."</p>
+                </section>
+                <section class="card">
+                    <h4>Sofía G.</h4>
+                    <p>"Me costaba conseguir un jean que me quedara cómodo y este superó todo. Excelente el calce."</p>
+                </section>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO, FORMULARIO FORMSPREE Y TABLA DE DATOS -->
+        <section id="contacto" class="contacto-section">
+            <h2>Escribinos</h2>
+            
+            <!-- Formulario conectado mediante método POST -->
+            <form action="https://formspree.io/f/mi-cuenta-ficticia" method="POST" class="contact-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresá tu nombre completo" required>
+               
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+               
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿En qué te podemos ayudar?" required></textarea>
+               
+                <button type="submit">Enviar Consulta</button>
+            </form>
+
+            <!-- Tabla de datos estructurada con combinación compleja (colspan) -->
+            <div class="table-container">
+                <h3>Consultas Recientes Recibidas</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Correo</th>
+                            <th>Mensaje Corto</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Luciana Pérez</td>
+                            <td>luciana@mail.com</td>
+                            <td>Consulta tabla de talles jean</td>
+                            <td>Respondido</td>
+                        </tr>
+                        <!-- Fila compleja combinada horizontalmente -->
+                        <tr>
+                            <td colspan="3" class="alert-row">Mensajes pendientes de respuesta de hoy</td>
+                            <td class="alert-count">1 Activo</td>
+                        </tr>
+                        <tr>
+                            <td>Marcos Díaz</td>
+                            <td>marcosd@mail.com</td>
+                            <td>¿Tienen stock de camperas en S?</td>
+                            <td>Pendiente</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ESTRUCTURA OBLIGATORIA: FOOTER (Fondo personalizado y Redes con enlaces) -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Avant-Garde Clothing Co. Todos los derechos reservados.</p>
+        <div class="social-icons">
+            <a href="https://instagram.com" target="_blank" aria-label="Seguinos en Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" aria-label="Seguinos en Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://wa.me/541100000000" target="_blank" aria-label="Escribinos por WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
